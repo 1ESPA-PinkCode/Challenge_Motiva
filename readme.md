@@ -19,3 +19,17 @@ A Mova é uma ferramenta de monitoramento e apoio à decisão. Ela só lê os da
 O diagrama da arquitetura v1 mostra como os sensores, o backend, o banco de dados, o serviço de análise, o painel e o app se conectam.
 
 ![Diagrama da arquitetura da Mova](docs/arquitetura-v1.png)
+
+## Como rodar o backend
+
+É preciso ter o Java 21 instalado. No terminal, a partir da pasta do projeto, rode:
+
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+Quando o backend iniciar, abra `http://localhost:8080/escadas`.
+A rota devolve uma lista com duas escadas fictícias: `E01` e `E02`.
+
+Para parar o servidor, pressione `Ctrl + C` no terminal.
